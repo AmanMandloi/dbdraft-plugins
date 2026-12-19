@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dbdraft": {
+      "type": "http",
+      "url": "https://dbdraft.dev/mcp"
+    }
+  }
+}

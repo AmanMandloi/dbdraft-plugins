@@ -1,0 +1,23 @@
+{
+  "name": "dbdraft",
+  "version": "1.0.0",
+  "description": "Design and edit database schemas and system architectures in DBDraft (diagrams as code), validate them, generate SQL migrations and simulate load.",
+  "author": {
+    "name": "DBDraft (Encodus Technologies Pvt. Ltd)",
+    "url": "https://dbdraft.dev"
+  },
+  "homepage": "https://dbdraft.dev/docs/mcp",
+  "repository": "https://github.com/AmanMandloi/dbdraft-plugins",
+  "license": "MIT",
+  "keywords": [
+    "database",
+    "schema",
+    "dbml",
+    "erd",
+    "architecture",
+    "system-design",
+    "migrations",
+    "diagrams"
+  ],
+  "privacyPolicyUrl": "https://dbdraft.dev/privacy"
+}

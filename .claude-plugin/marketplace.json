@@ -1,0 +1,17 @@
+{
+  "name": "dbdraft",
+  "description": "DBDraft plugins: design databases and system architectures as code, rendered as diagrams.",
+  "owner": {
+    "name": "DBDraft (Encodus Technologies Pvt. Ltd)",
+    "url": "https://dbdraft.dev"
+  },
+  "plugins": [
+    {
+      "name": "dbdraft",
+      "source": "./plugins/dbdraft",
+      "description": "Design and edit database schemas and system architectures in DBDraft, validate them, generate SQL migrations and simulate load.",
+      "category": "development",
+      "homepage": "https://dbdraft.dev/docs/mcp"
+    }
+  ]
+}

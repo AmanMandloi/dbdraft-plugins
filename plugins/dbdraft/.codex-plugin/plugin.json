@@ -1,0 +1,46 @@
+{
+  "name": "dbdraft",
+  "version": "1.0.0",
+  "description": "Design and edit database schemas and system architectures in DBDraft (diagrams as code), validate them, generate SQL migrations and simulate load.",
+  "author": {
+    "name": "DBDraft (Encodus Technologies Pvt. Ltd)",
+    "url": "https://dbdraft.dev"
+  },
+  "homepage": "https://dbdraft.dev/docs/mcp",
+  "repository": "https://github.com/AmanMandloi/dbdraft-plugins",
+  "license": "MIT",
+  "keywords": [
+    "database",
+    "schema",
+    "dbml",
+    "erd",
+    "architecture",
+    "system-design",
+    "migrations",
+    "diagrams"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "DBDraft",
+    "shortDescription": "Database & architecture diagrams",
+    "longDescription": "Design databases and system architectures as code with DBDraft. Ask for a schema or an architecture and get a validated, saved diagram you can open, share and keep editing. Works with relational (DBML), document (MongoDB), search (Elasticsearch/OpenSearch), warehouse and full-system architecture diagrams. Review schema changes between versions, generate ALTER migrations for PostgreSQL, MySQL and SQL Server, simulate an architecture under load to find bottlenecks, and try queries against generated sample data. Connecting requires a DBDraft Pro, Team or Enterprise plan.",
+    "developerName": "Encodus Technologies Pvt. Ltd",
+    "category": "Developer tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://dbdraft.dev",
+    "privacyPolicyURL": "https://dbdraft.dev/privacy",
+    "termsOfServiceURL": "https://dbdraft.dev/terms",
+    "defaultPrompt": [
+      "Use DBDraft to design a database schema for a food delivery app",
+      "Use DBDraft to draw the architecture of a URL shortener and simulate it at 10k requests per second",
+      "Use DBDraft to show what changed in my orders schema and write the migration"
+    ],
+    "brandColor": "#3EE6A0",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
+}
