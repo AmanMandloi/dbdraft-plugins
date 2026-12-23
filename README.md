@@ -19,9 +19,12 @@ Or, inside a session: `/plugin marketplace add AmanMandloi/dbdraft-plugins`, the
 
 ```bash
 codex plugin marketplace add AmanMandloi/dbdraft-plugins
+codex plugin add dbdraft@dbdraft
 ```
 
-Then open `/plugins` (or the Plugins Directory in the ChatGPT desktop app), choose the DBDraft marketplace and install **DBDraft**. You'll be asked to sign in to DBDraft.
+If you aren't asked to sign in, run `codex mcp login dbdraft`.
+
+In the ChatGPT desktop app, you can install **DBDraft** from the Plugins Directory after adding the marketplace.
 
 ## Other clients
 

@@ -13,7 +13,11 @@ Design databases and system architectures as code with [DBDraft](https://dbdraft
 ## Setup
 
 1. You need a DBDraft account on the **Pro, Team or Enterprise** plan (AI tool access isn't included in Free). See [pricing](https://dbdraft.dev/pricing).
-2. Install the plugin. In Claude Code: `/plugin install dbdraft --marketplace AmanMandloi/dbdraft-plugins`. In Codex: `codex plugin marketplace add AmanMandloi/dbdraft-plugins`, then install DBDraft from `/plugins`. Sign in when asked. In Claude Code, run `/mcp`, pick `dbdraft` and sign in in the browser. Sign-in uses OAuth; no API key is needed. You choose the workspace and whether the assistant may write.
+2. Install the plugin and sign in:
+   - **Claude Code:** run `claude plugin marketplace add AmanMandloi/dbdraft-plugins`, then `claude plugin install dbdraft@dbdraft`. In a session, run `/mcp`, pick `dbdraft` and sign in in the browser.
+   - **Codex:** run `codex plugin marketplace add AmanMandloi/dbdraft-plugins`, then `codex plugin add dbdraft@dbdraft`. If you aren't asked to sign in, run `codex mcp login dbdraft`.
+
+   Sign-in uses OAuth; no API key is needed. You choose the workspace and whether the assistant may write.
 3. Try: "Use DBDraft to design a database schema for a food delivery app."
 
 Every tool call counts toward your workspace's monthly MCP quota.
