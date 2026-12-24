@@ -11,7 +11,7 @@ Texts for Anthropic's plugin directory and the ChatGPT / Codex directory. Keep t
 - **Privacy:** https://dbdraft.dev/privacy · **Terms:** https://dbdraft.dev/terms · **Support:** https://dbdraft.dev/contact
 - **Category:** Developer tools
 - **Icon:** `plugins/dbdraft/assets/icon.png` (64×64) · **Logo:** `plugins/dbdraft/assets/logo.png` (512×512)
-- **Purchases outside the assistant:** Yes. Connecting needs a paid DBDraft plan (Pro, Team or Enterprise), bought on dbdraft.dev.
+- **Purchases outside the assistant:** Optional. Every plan works, including Free. Paid plans (Pro, Team, Enterprise) have higher limits and more features, and are bought on dbdraft.dev.
 
 ## Long description
 
@@ -22,7 +22,7 @@ Design databases and system architectures as code with DBDraft, without leaving 
 - **Schema changes:** see what changed between versions and get the migration script for PostgreSQL, MySQL or SQL Server, with warnings for data loss and long locks.
 - **Also:** export SQL DDL and code, start from templates, and try SQL, MongoDB or Elasticsearch queries against generated sample data.
 
-Sign in with your DBDraft account; you choose the workspace and whether the assistant may make changes. Requires a DBDraft Pro, Team or Enterprise plan.
+Sign in with your DBDraft account; you choose the workspace and whether the assistant may make changes. Every DBDraft plan works, including Free; each plan has a monthly limit on tool calls.
 
 ## Example prompts
 
@@ -32,7 +32,7 @@ Sign in with your DBDraft account; you choose the workspace and whether the assi
 
 ## Test cases for review (ChatGPT directory: 5 positive, 3 negative)
 
-Reviewers need a DBDraft account on a paid plan; create a dedicated review account (do not share a personal login).
+Reviewers need a DBDraft account on the Pro plan or higher: Free can connect, but it has no version history (positive test 5) and holds at most 2 diagrams. Create a dedicated review account (do not share a personal login).
 
 Positive (the plugin should be used):
 1. "Design a PostgreSQL schema for a library: books, members, loans." → `get_language_reference` (dbml), `validate_source`, `create_diagram`; reply includes the diagram link.

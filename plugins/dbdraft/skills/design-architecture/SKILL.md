@@ -9,7 +9,7 @@ ArchML describes components (clients, gateways, services, queues, caches, databa
 
 ## Before you start
 
-- If the DBDraft tools are not available, tell the user to connect the plugin (in Claude Code: run `/mcp` and sign in to `dbdraft`; in ChatGPT or Codex: connect DBDraft from the plugin page). Connecting needs a DBDraft Pro, Team or Enterprise plan (https://dbdraft.dev/pricing).
+- If the DBDraft tools are not available, tell the user to connect the plugin (in Claude Code: run `/mcp` and sign in to `dbdraft`; in ChatGPT or Codex: connect DBDraft from the plugin page). Every DBDraft plan works, including Free; each plan has a monthly limit on tool calls (https://dbdraft.dev/pricing).
 
 ## Steps
 

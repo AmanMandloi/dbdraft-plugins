@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "DBDraft",
     "shortDescription": "Database & architecture diagrams",
-    "longDescription": "Design databases and system architectures as code with DBDraft. Ask for a schema or an architecture and get a validated, saved diagram you can open, share and keep editing. Works with relational (DBML), document (MongoDB), search (Elasticsearch/OpenSearch), warehouse and full-system architecture diagrams. Review schema changes between versions, generate ALTER migrations for PostgreSQL, MySQL and SQL Server, simulate an architecture under load to find bottlenecks, and try queries against generated sample data. Connecting requires a DBDraft Pro, Team or Enterprise plan.",
+    "longDescription": "Design databases and system architectures as code with DBDraft. Ask for a schema or an architecture and get a validated, saved diagram you can open, share and keep editing. Works with relational (DBML), document (MongoDB), search (Elasticsearch/OpenSearch), warehouse and full-system architecture diagrams. Review schema changes between versions, generate ALTER migrations for PostgreSQL, MySQL and SQL Server, simulate an architecture under load to find bottlenecks, and try queries against generated sample data. Every DBDraft plan works, including Free; each plan has a monthly limit on tool calls.",
     "developerName": "Encodus Technologies Pvt. Ltd",
     "category": "Developer tools",
     "capabilities": [
