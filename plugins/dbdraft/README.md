@@ -12,7 +12,7 @@ Design databases and system architectures as code with [DBDraft](https://dbdraft
 
 ## Setup
 
-1. You need a DBDraft account on the **Pro, Team or Enterprise** plan (AI tool access isn't included in Free). See [pricing](https://dbdraft.dev/pricing).
+1. You need a DBDraft account. Every plan works, including **Free**; each plan has a monthly limit on tool calls. See [pricing](https://dbdraft.dev/pricing).
 2. Install the plugin and sign in:
    - **Claude Code:** run `claude plugin marketplace add AmanMandloi/dbdraft-plugins`, then `claude plugin install dbdraft@dbdraft`. In a session, run `/mcp`, pick `dbdraft` and sign in in the browser.
    - **Codex:** run `codex plugin marketplace add AmanMandloi/dbdraft-plugins`, then `codex plugin add dbdraft@dbdraft`. If you aren't asked to sign in, run `codex mcp login dbdraft`.

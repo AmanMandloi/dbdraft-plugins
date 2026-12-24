@@ -4,7 +4,7 @@ Official plugins for [DBDraft](https://dbdraft.dev): design databases and system
 
 One plugin, [`plugins/dbdraft`](plugins/dbdraft), works in **Claude Code** and in **OpenAI Codex / ChatGPT**. It connects to DBDraft's MCP server and adds skills for designing schemas, designing architectures and writing migrations. See its [README](plugins/dbdraft/README.md) for what it does.
 
-> Requires a DBDraft **Pro, Team or Enterprise** plan. [Pricing](https://dbdraft.dev/pricing)
+> Works with every DBDraft plan, including **Free**. Each plan has a monthly limit on tool calls. [Pricing](https://dbdraft.dev/pricing)
 
 ## Install in Claude Code
 
